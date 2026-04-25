@@ -1,0 +1,12 @@
+.pb { width: 100%; }
+.pb-header { display: flex; justify-content: space-between; margin-bottom: 5px; }
+.pb-label { font-size: 0.78rem; color: var(--text-muted); }
+.pb-pct { font-size: 0.78rem; font-weight: 700; color: var(--primary); }
+.pb-pct--done { color: var(--success); }
+.pb-track { width: 100%; background: var(--border); border-radius: 999px; overflow: hidden; }
+.pb--sm .pb-track { height: 4px; }
+.pb--md .pb-track { height: 7px; }
+.pb--lg .pb-track { height: 10px; }
+.pb-fill { height: 100%; border-radius: 999px; transition: width 0.5s ease; }
+.pb-fill--default { background: linear-gradient(90deg, var(--primary), var(--accent)); }
+.pb-fill--done { background: linear-gradient(90deg, var(--success), #22c55e); }

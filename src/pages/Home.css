@@ -1,0 +1,141 @@
+.home-hero {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+  margin-bottom: 28px;
+  box-shadow: var(--shadow-sm);
+}
+
+.home-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.home-desc {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 600px;
+  margin-bottom: 24px;
+}
+
+.home-search {
+  display: flex;
+  gap: 10px;
+  max-width: 500px;
+}
+
+.home-search-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-family: var(--font-body);
+  outline: none;
+  transition: var(--transition);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.home-search-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.home-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.home-stat {
+  padding: 20px 24px;
+  text-align: center;
+}
+
+.home-stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  font-family: var(--font-heading);
+  margin-bottom: 4px;
+}
+
+.home-stat-label {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.home-section {}
+.home-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.home-section-header h2 {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.home-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.home-course-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-course-header {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.home-course-icon { font-size: 2.4rem; filter: drop-shadow(0 2px 8px rgba(0,0,0,0.3)); }
+
+.home-course-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.home-course-title {
+  font-size: 0.92rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.home-course-instructor {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.home-course-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.home-course-btn { width: 100%; margin-top: 4px; }
+
+@media (max-width: 600px) {
+  .home-hero { padding: 24px; }
+  .home-title { font-size: 1.3rem; }
+  .home-stats { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .home-search { flex-direction: column; }
+}

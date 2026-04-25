@@ -1,0 +1,58 @@
+.courses-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.filters-toggle { display: none; }
+
+.courses-filters {
+  padding: 20px;
+  margin-bottom: 24px;
+}
+
+.courses-filters-inner {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.filter-group { min-width: 160px; flex: 1; }
+
+.courses-error {
+  padding: 14px 18px;
+  background: var(--error-bg);
+  border: 1px solid #fca5a5;
+  border-radius: var(--radius-sm);
+  color: var(--error);
+  font-size: 0.88rem;
+  margin-bottom: 20px;
+}
+
+.courses-empty {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .filters-toggle { display: flex; }
+  .courses-filters { display: none; }
+  .courses-filters--open { display: block; }
+  .courses-filters-inner { flex-direction: column; }
+  .filter-group { width: 100%; min-width: unset; }
+  .courses-grid { grid-template-columns: 1fr; }
+}

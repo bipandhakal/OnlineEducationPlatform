@@ -1,0 +1,183 @@
+.cd-breadcrumb {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.cd-breadcrumb a { color: var(--primary); }
+.cd-breadcrumb a:hover { text-decoration: underline; }
+.cd-breadcrumb span[aria-current] { color: var(--text); }
+
+.cd-layout {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 24px;
+  align-items: start;
+}
+
+.cd-main { display: flex; flex-direction: column; gap: 20px; }
+
+.cd-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  border-radius: var(--radius) !important;
+  min-height: 160px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.cd-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.65) 100%);
+}
+
+.cd-hero-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cd-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.cd-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.cd-curriculum { padding: 20px 24px; }
+.cd-curriculum h2 { font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+
+.cd-modules {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.cd-module {
+  border-bottom: 1px solid var(--border);
+}
+.cd-module:last-child { border-bottom: none; }
+
+.cd-module-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 14px 18px;
+  gap: 12px;
+  background: var(--surface);
+}
+
+.cd-module-left { display: flex; align-items: center; gap: 12px; }
+
+.cd-module-num {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary);
+  min-width: 24px;
+  font-family: var(--font-heading);
+}
+
+.cd-module-sub {
+  display: block;
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-light);
+}
+
+.cd-module-title {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.cd-instructor-section { padding: 20px 24px; }
+.cd-instructor-section h2 { font-size: 1rem; font-weight: 600; margin-bottom: 14px; }
+
+.cd-instructor-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cd-instructor-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cd-instructor-name { font-size: 0.95rem; font-weight: 600; }
+
+.cd-sidebar { position: sticky; top: 24px; }
+
+.cd-enrol {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cd-price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  font-family: var(--font-heading);
+  text-align: center;
+}
+.cd-price--free { color: var(--success); }
+
+.cd-enrol-btn { width: 100%; }
+.cd-dashboard-btn { width: 100%; }
+
+.cd-completed {
+  width: 100%;
+  padding: 10px;
+  background: var(--success-bg);
+  color: var(--success);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.cd-progress-btns { display: flex; gap: 6px; width: 100%; }
+.cd-progress-btns .btn { flex: 1; }
+.cd-progress-hint { font-size: 0.72rem; color: var(--text-light); text-align: center; }
+
+.cd-modal-body { display: flex; flex-direction: column; gap: 16px; }
+.cd-modal-course { padding: 12px; background: var(--bg); border-radius: var(--radius-sm); }
+.cd-modal-course strong { display: block; font-size: 0.9rem; margin-bottom: 2px; }
+.cd-modal-course p { font-size: 0.78rem; color: var(--text-muted); }
+.cd-modal-price { display: flex; justify-content: space-between; font-weight: 600; padding: 10px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.cd-modal-actions { display: flex; gap: 10px; justify-content: flex-end; }
+
+@media (max-width: 900px) {
+  .cd-layout { grid-template-columns: 1fr; }
+  .cd-sidebar { position: static; order: -1; }
+}
+@media (max-width: 600px) {
+  .cd-modal-actions { flex-direction: column; }
+}
